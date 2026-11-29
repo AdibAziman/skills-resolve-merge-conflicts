@@ -1,1 +1,1 @@
-References available upon request.
+References: GitHub Trainer and Supportocat (contact details available upon request).
